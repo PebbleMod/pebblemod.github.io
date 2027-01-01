@@ -8,9 +8,9 @@ const showSaveFilePicker = fileName => window.showSaveFilePicker({
     ...(!isTypeFilterAvailable() ? {} : {
         types: [
             {
-                description: 'PenguinMod Project',
+                description: 'PebbleMod Project',
                 accept: {
-                    'application/x.scratch.sb3': '.pmp'
+                    'application/x.scratch.sb3': '.pebble'
                 }
             }
         ],
@@ -26,13 +26,19 @@ const showOpenFilePicker = async () => {
                 {
                     description: 'Supported Files',
                     accept: {
-                        'application/x.scratch.sb3': ['.pmp', '.pm', '.sb3', '.sb2', '.sb']
+                        'application/x.scratch.sb3': ['.pmp', '.pm', '.sb3', '.sb2', '.sb, .pebble']
                     }
                 },
                 {
                     description: 'PenguinMod Project',
                     accept: {
                         'application/x.scratch.sb3': ['.pmp', '.pm']
+                    }
+                },
+                 {
+                    description: 'PebbleMod Project',
+                    accept: {
+                        'application/x.scratch.sb3': ['.pebble']
                     }
                 },
                 {
