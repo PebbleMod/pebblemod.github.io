@@ -26,7 +26,7 @@ const CrashMessage = props => (
                     defaultMessage={'We are so sorry, but it looks like the page has crashed.' +
                         ' Please refresh your page to try' +
                         ' again.' +
-                        ' If the problem persists, please report the downloadable error below to our Discord.'}
+                        ' If the problem persists, please report the downloadable error below to our developers on Scratch (Keyethewizard44).'}
                     description="Message to inform the user that page has crashed."
                     id="tw.gui.crashMessage.description"
                 />
