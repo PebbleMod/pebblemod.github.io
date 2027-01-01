@@ -1108,6 +1108,15 @@ const menuItems = [
         extDeveloper: 'DogeisCut',
         featured: true
     },
+      {
+        name: 'ElectraAPI',
+        extensionId: 'https://electramod-extensions-gallery.vercel.app/extensions/Aness6040/electraapi.js',
+        iconURL: 'https://electramod-extensions-gallery.vercel.app/images/Aness6040/electraapi.svg',
+        tags: ['penguinmod'],
+        description: 'Based on Pang API for ElectraMod.',
+        extDeveloper: 'Aness6040',
+        featured: true
+    },
     {
         name: 'Date Format',
         extensionId: 'https://extensions.penguinmod.com/extensions/ddededodediamante/dateFormatV2.js',
@@ -1115,6 +1124,27 @@ const menuItems = [
         tags: ['penguinmod', 'datamgmt'],
         description: 'Manage, format and compare dates.',
         extDeveloper: 'ddededodediamante',
+        featured: true
+    },
+    {
+        name: 'ExtCreate',
+        href: 'https://extcreate.snail-ide.com/',
+        extensionId: 'special_ExtCreate',
+        iconURL: extCreateIcon,
+        insetIconURL: extCreateInset,
+        description: 'Snail IDE version of TurboBuilder',
+        collaborator: 'Started by JeremyGamer13, continued by jwklong, modified by nmsderp',
+        tags: ['builders'],
+        featured: true
+    },
+    {
+        name: 'PenguinBuilder',
+        href: 'https://chickencuber.github.io/PenguinBuilder/editor/',
+        extensionId: 'special_PenguinBuilder',
+        iconURL: 'https://u.cubeupload.com/Mr_rudy/costume1.png',
+        description: 'Create your own extensions using Blockly.',
+        collaborator: 'chickencuber',
+        tags: ['builders'],
         featured: true
     },
     {
