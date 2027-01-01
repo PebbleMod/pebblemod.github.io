@@ -383,6 +383,7 @@ class Interface extends React.Component {
                                 </div>
                             )}
                             <h2>Winter update coming soon...</h2>
+                            <p>PebbleMod is a mod of PenguinMod that adds more UI or features in the main editor. PenguinMod is a cool mod of TurboWarp to share projects with other people. TurboWarp is a Scratch mod that compiles projects to JavaScript to make them run really fast. Try it out by choosing an uploaded project below or making your own in the editor.</p>
                             {/* remix info */}
                             {(extraProjectInfo.isRemix && remixedProjectInfo.loaded) && (
                                 <div className={styles.unsharedUpdate}>
