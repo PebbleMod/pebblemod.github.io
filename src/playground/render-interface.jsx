@@ -519,12 +519,12 @@ class Interface extends React.Component {
                                           <a
                                             target="_blank"
                                             rel="noreferrer"
-                                            href={`https:/studio.penguinmod.com/${projectId}`}
+                                            href={`https://studio.penguinmod.com/#${projectId}`}
                                             className={styles.reportLink}
                                         >
                                             <img
                                                 src="viewinpm.png"
-                                                alt="!"
+                                                alt=""
                                             />
                                             <FormattedMessage
                                                 defaultMessage="View Project on PenguinMod"
