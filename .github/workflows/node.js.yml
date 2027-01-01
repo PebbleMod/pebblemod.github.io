@@ -5,6 +5,8 @@ on:
   repository_dispatch:
   push:
     branches: ["develop"]
+  pull_request:
+    branches: ["develop"]
 
 permissions:
   contents: read
@@ -31,7 +33,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: pnpm
 
       - name: Install dependencies
         run: pnpm install --ignore-workspace --frozen-lockfile --shamefully-hoist --ignore-scripts
@@ -50,6 +51,7 @@ jobs:
           path: ./build
 
   deploy:
+    if: github.event_name != 'pull_request'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
