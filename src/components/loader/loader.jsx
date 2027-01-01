@@ -122,7 +122,7 @@ const UTList = [
     'oh no cringe',
     'me when i wake up in the middle of the night<br/><img src="https://pbs.twimg.com/media/FZyQ8-eagAAunGr?format=jpg&amp;name=medium" width="50" height="50"/>',
     'The name of PebbleMod was inspired by an old Scratch 1.4 mod <small>(not gandi ide)</small>',
-    '3 mods deep!'
+    '3 mods deep!',
         'BlueCatty is cool',
     '@carters3421 on Scratch made the Purple Square Guy Sprite, its basically his mascot!',
     'Also check out <a style="color: lightgray;" href="https://librekitten.org/">LibreKitten</a>!',
@@ -150,7 +150,7 @@ const UTList = [
     'oh no cringe',
     'me when i wake up in the middle of the night<br/><img src="https://corsproxy.io/?https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FFZyQ8-eagAAunGr%3Fformat%3Djpg%26name%3Dmedium" width="50" height="50"/>',
     'The name of BlueCatty was inspired by nmsderp who added the scratch trademark <small>(not gandi ide)</small>',
-    '4 mods deep!'
+    '4 mods deep!',
       'KTWNM is cool',
     '@carters3421 on Scratch made the Purple Square Guy Sprite, its basically his mascot!',
     'Also check out <a style="color: lightgray;" href="https://ketey-ide.github.io/">Ketey IDE</a>! My old mod!',
@@ -292,7 +292,7 @@ const UTList = [
     "Snail IDE Noticed ScratchDaPony :)",
     "Crazy? I was crazy once, they locked me in a room, a rubber room, a rubber room with rats, and rats make me crazy.",
     "@redspacecat is remaking Geometry Dash in Snail IDE, with level sharing!",
-    'There is a lot of tips because i got them from scratch mods!'
+    'There is a lot of tips because i got them from scratch mods!',
     'KTWNumberMod has an originchats server that you can join at https://originchats.com/app/keyethewizardshost.host.originchats.com/general'
 ];
 
