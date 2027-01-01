@@ -446,6 +446,16 @@ const menuItems = [
         featured: true
     },
     {
+        name: 'SnailShare API',
+        extensionId: 'https://snail-ide.js.org/api.js',
+        iconURL: 'https://snail-ide.js.org/snailideapiext.png',
+        snailExt: true,
+        collaborator: 'BA4X',
+        tags: ['penguinmod'],
+        description: 'Fetch details of projects and users from Snailshare.',
+        featured: true
+    },
+    {
         name: 'Tune Shark V3',
         extensionId: 'https://sharkpool-sp.github.io/SharkPools-Extensions/extension-code/Tune-Shark-V3.js',
         iconURL: sharkpoolTuneIcon,
