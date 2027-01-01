@@ -262,6 +262,15 @@ const menuItems = [
         featured: true
     },
     {
+        name: 'Dog',
+        extensionId: 'https://pebblemod.github.io/extension-gallery/extensions/PebbleMod/dogs.js',
+        iconURL: 'https://pebblemod.github.io/extension-gallery/images/dog.svg',
+        tags: ['penguinmod'],
+        description: 'Stuff about dogs.',
+        extDeveloper: 'Keyethewizard44',
+        featured: true
+    },
+    {
         name: 'Iris Text',
         extensionId: 'https://extensions.penguinmod.com/extensions/Gen1x/iris-text.js',
         iconURL: 'https://extensions.penguinmod.com/images/Gen1x/iris-text.avif',
