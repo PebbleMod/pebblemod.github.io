@@ -293,7 +293,26 @@ const menuItems = [
         ),
         featured: true
     },
+    
+    { {
+        name: 'Meme Extesnion',
+        extensionId: 'https://banana-mod.github.io/MemeExtension/MemeExtension.js',
+        iconURL: 'https://banana-mod.github.io/MemeExtension/memeextension.svg',
+        collaborator: 'Banana-mod',
+        tags: ['banana-mod'],
+        description: 'Get fresh baked memes.',
+        featured: true
+    },
+
     {
+        name: 'BlockBeat',
+        extensionId: 'https://banana-mod.github.io/BlockBeat/blockBeat.js',
+        iconURL: 'https://banana-mod.github.io/BlockBeat/blockBeat.svg',
+        collaborator: 'Banana-mod',
+        tags: ['banana-mod'],
+        description: 'Play the coolest beats using bytebeat.',
+        featured: true
+    },
         name: 'Face Sensing',
         extensionId: 'https://extensions.turbowarp.org/lab/face-sensing.js',
         iconURL: faceSensingIconURL,
