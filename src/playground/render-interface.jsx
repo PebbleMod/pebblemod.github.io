@@ -520,7 +520,7 @@ class Interface extends React.Component {
                                             target="_blank"
                                             rel="noreferrer"
                                             href={`https://studio.penguinmod.com/#${projectId}`}
-                                            className={styles.reportLink}
+                                            className={styles.shareLink}
                                         >
                                             <img
                                                 src="viewinpm.png"
