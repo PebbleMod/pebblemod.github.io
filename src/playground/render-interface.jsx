@@ -223,6 +223,12 @@ const Footer = () => (
                             description="Link to source code"
                             id="tw.code"
                         />
+                               </a>
+                    <a href="/?livetests">
+                        <FormattedMessage
+                            defaultMessage="LiveTests"
+                            description="Livetests for PebbleMod"
+                            id="tw.live"
                     </a>
                 </div>
             </div>
