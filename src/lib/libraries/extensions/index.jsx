@@ -293,9 +293,8 @@ const menuItems = [
         ),
         featured: true
     },
-    
-    { {
-        name: 'Meme Extesnion',
+    {
+        name: 'Meme Extension',
         extensionId: 'https://banana-mod.github.io/MemeExtension/MemeExtension.js',
         iconURL: 'https://banana-mod.github.io/MemeExtension/memeextension.svg',
         collaborator: 'Banana-mod',
@@ -303,7 +302,6 @@ const menuItems = [
         description: 'Get fresh baked memes.',
         featured: true
     },
-
     {
         name: 'BlockBeat',
         extensionId: 'https://banana-mod.github.io/BlockBeat/blockBeat.js',
@@ -313,6 +311,7 @@ const menuItems = [
         description: 'Play the coolest beats using bytebeat.',
         featured: true
     },
+    {
         name: 'Face Sensing',
         extensionId: 'https://extensions.turbowarp.org/lab/face-sensing.js',
         iconURL: faceSensingIconURL,
