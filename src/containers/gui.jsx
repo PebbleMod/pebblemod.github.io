@@ -73,6 +73,7 @@ class GUI extends React.Component {
         }
         const welcomeModalContent = (
             <div style={{ padding: '20px', "backgroundColor":"rgba(255, 255, 255, 0.7)"}}>
+               <br/><img src="https://pebblemod.github.io/images/pebble-project.png" width="50" height="50"/>
                 <h1>Welcome to PebbleMod!</h1>
                 <p>HAPPY NEW YEAR</p>
                 <p>PebbleMod is a mod of PenguinMod that complies to JS to run PenguinMod projects fast.</p>
