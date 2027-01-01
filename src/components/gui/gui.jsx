@@ -15,9 +15,7 @@ import VM from 'scratch-vm';
 import Renderer from 'scratch-render';
 
 import Blocks from '../../containers/blocks.jsx';
-import CostumeTab from '../../containers/costume-tab.jsx';
 import TargetPane from '../../containers/target-pane.jsx';
-import SoundTab from '../../containers/sound-tab.jsx';
 import VariablesTab from '../../containers/variables-tab.jsx';
 import FilesTab from '../../containers/files-tab.jsx';
 import StageWrapper from '../../containers/stage-wrapper.jsx';
@@ -50,6 +48,7 @@ import {resolveStageSize} from '../../lib/screen-utils';
 import {isRendererSupported, isBrowserSupported} from '../../lib/tw-environment-support-prober';
 
 import styles from './gui.css';
+import LazyTab from './lazy-tab.jsx';
 import plusIcon from './add-tab.svg';
 import addExtensionIcon from './icon--extensions.svg';
 import codeIcon from './icon--code.svg';
@@ -59,6 +58,9 @@ import variablesIcon from './icon--variables.svg';
 import filesIcon from './icon--files.svg';
 
 const urlParams = new URLSearchParams(location.search);
+
+const loadCostumeTab = () => import(/* webpackChunkName: "costume-tab" */ '../../containers/costume-tab.jsx');
+const loadSoundTab = () => import(/* webpackChunkName: "sound-tab" */ '../../containers/sound-tab.jsx');
 
 const IsLocal = String(window.location.href).startsWith(`http://localhost:`);
 const IsLiveTests = urlParams.has('livetests');
@@ -629,13 +631,16 @@ const GUIComponent = props => {
                                     </Box>
                                 </TabPanel>
                                 <TabPanel className={tabClassNames.tabPanel}>
-                                    {costumesTabVisible ? <CostumeTab
-                                        vm={vm}
-                                        isDark={isDark}
+                                    {costumesTabVisible ? <LazyTab
+                                        load={loadCostumeTab}
+                                        componentProps={{vm, isDark}}
                                     /> : null}
                                 </TabPanel>
                                 <TabPanel className={tabClassNames.tabPanel}>
-                                    {soundsTabVisible ? <SoundTab vm={vm} /> : null}
+                                    {soundsTabVisible ? <LazyTab
+                                        load={loadSoundTab}
+                                        componentProps={{vm}}
+                                    /> : null}
                                 </TabPanel>
                                 <TabPanel className={tabClassNames.tabPanel}>
                                     {variablesTabVisible ? <VariablesTab vm={vm} /> : null}
