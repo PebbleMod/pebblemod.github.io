@@ -18,8 +18,6 @@ const Arcade = require('./PressStart2P.ttf');
 const Archivo = require('./Archivo-Regular.ttf');
 const ArchivoBlack = require('./Archivo-Black.ttf');
 
-const log = require('../log').default;
-
 const fontSource = {
     'Sans Serif': SansSerif,
     'Serif': Serif,
@@ -39,33 +37,9 @@ const fontSource = {
 };
 
 const fontData = {};
-
-const fetchFonts = () => {
-    const promises = [];
-    for (const fontName of Object.keys(fontSource)) {
-        promises.push(fetch(fontSource[fontName])
-            .then(res => {
-                if (!res.ok) {
-                    throw new Error(`Cannot load font: ${fontName} (invalid HTTP response)`);
-                }
-                return res.blob();
-            })
-            .then(blob => new Promise((resolve, reject) => {
-                const fr = new FileReader();
-                fr.onload = () => resolve(fr.result);
-                fr.onerror = () => reject(new Error(`Cannot load font: ${fontName} (could not read)`));
-                fr.readAsDataURL(blob);
-            }))
-            .then(url => {
-                fontData[fontName] = `@font-face{font-family:"${fontName}";src:url("${url}");}`;
-            })
-            .catch(err => {
-                log.error(err);
-            })
-        );
-    }
-    return Promise.all(promises);
-};
+for (const fontName of Object.keys(fontSource)) {
+    fontData[fontName] = `@font-face{font-family:"${fontName}";src:url("${fontSource[fontName]}");font-display:swap;}`;
+}
 
 const addFontsToDocument = () => {
     if (document.getElementById('scratch-font-styles')) {
@@ -84,24 +58,10 @@ const addFontsToDocument = () => {
     document.body.insertBefore(documentStyleTag, document.body.firstChild);
 };
 
-const waitForFontsToLoad = () => {
-    const promises = [];
-    if (document.fonts && document.fonts.load) {
-        for (const fontName in fontData) {
-            promises.push(document.fonts.load(`12px ${fontName}`));
-        }
-    }
-    return Promise.all(promises);
+const loadFonts = () => {
+    addFontsToDocument();
+    return Promise.resolve();
 };
-
-const loadFonts = () => fetchFonts()
-    .then(() => {
-        addFontsToDocument();
-        return waitForFontsToLoad();
-    })
-    .catch(err => {
-        log.error(err);
-    });
 
 const getFonts = () => fontData;
 

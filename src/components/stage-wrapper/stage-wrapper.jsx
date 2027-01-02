@@ -7,7 +7,6 @@ import Box from '../box/box.jsx';
 import {STAGE_DISPLAY_SIZES} from '../../lib/layout-constants.js';
 import StageHeader from '../../containers/stage-header.jsx';
 import Stage from '../../containers/stage.jsx';
-import Loader from '../loader/loader.jsx';
 
 import styles from './stage-wrapper.css';
 
@@ -17,7 +16,6 @@ const StageWrapperComponent = function (props) {
         isFullScreen,
         isRtl,
         isRendererSupported,
-        loading,
         stageSize,
         vm
     } = props;
@@ -51,9 +49,6 @@ const StageWrapperComponent = function (props) {
                         null
                 }
             </Box>
-            {loading ? (
-                <Loader isFullScreen={isFullScreen} />
-            ) : null}
         </Box>
     );
 };
@@ -63,7 +58,6 @@ StageWrapperComponent.propTypes = {
     isFullScreen: PropTypes.bool,
     isRendererSupported: PropTypes.bool.isRequired,
     isRtl: PropTypes.bool.isRequired,
-    loading: PropTypes.bool,
     stageSize: PropTypes.oneOf(Object.keys(STAGE_DISPLAY_SIZES)).isRequired,
     vm: PropTypes.instanceOf(VM).isRequired
 };

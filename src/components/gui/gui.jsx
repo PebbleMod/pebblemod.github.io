@@ -19,7 +19,6 @@ import TargetPane from '../../containers/target-pane.jsx';
 import VariablesTab from '../../containers/variables-tab.jsx';
 import FilesTab from '../../containers/files-tab.jsx';
 import StageWrapper from '../../containers/stage-wrapper.jsx';
-import Loader from '../loader/loader.jsx';
 import Box from '../box/box.jsx';
 import MenuBar from '../menu-bar/menu-bar.jsx';
 import CostumeLibrary from '../../containers/costume-library.jsx';
@@ -126,7 +125,6 @@ const GUIComponent = props => {
         customStageSize,
         enableCommunity,
         intl,
-        isCreating,
         isDark,
         isEmbedded,
         isFullScreen,
@@ -135,7 +133,6 @@ const GUIComponent = props => {
         isShared,
         isWindowFullScreen,
         isTelemetryEnabled,
-        loading,
         logo,
         renderLogin,
         onClickAbout,
@@ -398,7 +395,6 @@ const GUIComponent = props => {
                     isEmbedded={isEmbedded}
                     isRendererSupported={isRendererSupported()}
                     isRtl={isRtl}
-                    loading={loading}
                     stageSize={STAGE_SIZE_MODES.large}
                     vm={vm}
                 >
@@ -424,15 +420,6 @@ const GUIComponent = props => {
                         onOptOut={onTelemetryModalOptOut}
                         onRequestClose={onRequestCloseTelemetryModal}
                         onShowPrivacyPolicy={onShowPrivacyPolicy}
-                    />
-                ) : null}
-                {loading ? (
-                    <Loader isFullScreen />
-                ) : null}
-                {isCreating ? (
-                    <Loader
-                        isFullScreen
-                        messageId={isPlayground ? "pm.loader.playground" : "gui.loader.creating"}
                     />
                 ) : null}
                 {isBrowserSupported() ? null : (
@@ -704,7 +691,6 @@ GUIComponent.propTypes = {
     }),
     enableCommunity: PropTypes.bool,
     intl: intlShape.isRequired,
-    isCreating: PropTypes.bool,
     isDark: PropTypes.bool,
     isEmbedded: PropTypes.bool,
     isFullScreen: PropTypes.bool,
@@ -712,7 +698,6 @@ GUIComponent.propTypes = {
     isRtl: PropTypes.bool,
     isShared: PropTypes.bool,
     isWindowFullScreen: PropTypes.bool,
-    loading: PropTypes.bool,
     logo: PropTypes.string,
     onActivateCostumesTab: PropTypes.func,
     onActivateSoundsTab: PropTypes.func,
@@ -771,9 +756,7 @@ GUIComponent.defaultProps = {
     canShare: false,
     canUseCloud: false,
     enableCommunity: false,
-    isCreating: false,
     isShared: false,
-    loading: false,
     showComingSoon: false,
     stageSizeMode: STAGE_SIZE_MODES.large
 };

@@ -103,17 +103,16 @@ class GUI extends React.Component {
             onVmInit,
             projectHost,
             projectId,
-            /* eslint-enable no-unused-vars */
-            children,
             fetchingProject,
             isLoading,
             loadingStateVisible,
+            /* eslint-enable no-unused-vars */
+            children,
             isPlayground,
             ...componentProps
         } = this.props;
         return (<>
             <GUIComponent
-                loading={fetchingProject || isLoading || loadingStateVisible}
                 isPlayground={isPlayground}
                 {...componentProps}
             >

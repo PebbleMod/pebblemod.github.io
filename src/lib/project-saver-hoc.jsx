@@ -347,7 +347,6 @@ const ProjectSaverHOC = function (WrappedComponent) {
             } = this.props;
             return (
                 <WrappedComponent
-                    isCreating={isAnyCreatingNewState}
                     {...componentProps}
                 />
             );
